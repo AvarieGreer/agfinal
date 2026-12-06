@@ -1,87 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home | Morrowfen House</title>
-    <link rel="icon" href="images/favicon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Morrowfen House</title>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-        <div class="wrap header-row">
-            <a href="index.html">
-                <img src="images/logo.png" alt="Morrowfen House home"
-                     width="160" height="60">
-            </a>
-            <nav aria-label="Main navigation">
-                <ul class="nav-links">
-                    <li><a href="index.html" aria-current="page">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="product.html">Rooms</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
 
-    <main id="main" tabindex="-1">
-        <section class="section wrap hero">
-            <div class="hero-text">
-                <h1>Book a room at Morrowfen</h1>
-                <p class="hero-line">Starts at $450 a night for 3 bed 2 bathroom</p>
-                <a class="button" href="product.html">View room</a>
-            </div>
-            <img class="hero-thumb" src="images/hero.jpg" width="800" height="600"
-                 alt="Placeholder: two wooden cabins in tall golden grass">
-        </section>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">❧</span>
+      <span class="brand-name">Morrowfen<small>House</small></span>
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="product.html">Rooms</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
-        <section class="section wrap">
-            <img class="wide-img" src="images/interior.jpg" width="1200" height="750"
-                 alt="Placeholder: living area with wooden shelves, beams and a long table">
-            <h2 class="center">Stay in the house</h2>
-            <p class="center">[Placeholder: a short description of the room and what makes a stay at Morrowfen special.]</p>
-            <p class="center"><a href="about.html">About us</a></p>
-        </section>
+<main>
+  <section class="home-intro page-wrap">
+    <div class="intro-copy">
+      <p class="eyebrow">A quiet place to return to</p>
+      <h1>Book a room<br>at Morrowfen</h1>
+    </div>
 
-        <section class="section wrap">
-            <h2 class="center">Things to do at Morrowfen</h2>
-            <div class="things">
-                <figure>
-                    <img src="images/dining.jpg" width="800" height="600"
-                         alt="Placeholder: a table set with plates of food">
-                    <figcaption>Dining</figcaption>
-                </figure>
-                <figure>
-                    <img src="images/hike.jpg" width="800" height="600"
-                         alt="Placeholder: autumn hills under a pale sky">
-                    <figcaption>Hike</figcaption>
-                </figure>
-            </div>
-            <p class="center"><a href="product.html">View room details</a></p>
-        </section>
-    </main>
+    <div class="intro-booking">
+      <p>Slow mornings. Open skies.<br>A stay that feels like home.</p>
+      <p class="price-note">
+        Stays from $450 a night<br>
+        for 3 bed 2 bathroom
+      </p>
+    </div>
 
-    <footer class="site-footer">
-        <div class="wrap header-row">
-            <a href="index.html">
-                <img src="images/logo.png" alt="Morrowfen House home"
-                     width="160" height="60">
-            </a>
-            <nav aria-label="Footer navigation">
-                <ul class="nav-links">
-                    <li><a href="index.html" aria-current="page">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="product.html">Rooms</a></li>
-                </ul>
-            </nav>
-        </div>
-        <p class="wrap credits">[Placeholder: photo and design credits]</p>
-    </footer>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
-    <script src="js/script.js" defer></script>
+    <img class="intro-image rounded-image"
+      src="images/cabin-exterior.jpg"
+      alt="Morrowfen House cabins">
+  </section>
+
+  <section class="page-wrap">
+    <img class="home-feature rounded-image"
+      src="images/main-interior.jpg"
+      alt="Morrowfen House interior">
+  </section>
+
+  <section class="page-wrap activities-section">
+    <p class="section-kicker">Things to do at Morrowfen</p>
+
+    <div class="activity-grid">
+      <a class="activity-card" href="about.html">
+        <img class="rounded-image"
+          src="images/dining.jpg" alt="Dining table">
+        <span>Dining</span>
+      </a>
+
+      <a class="activity-card" href="about.html">
+        <img class="rounded-image"
+          src="images/hiking.jpg" alt="Mountain hiking view">
+        <span>Hike</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">❧</span>
+      <span class="brand-name">Morrowfen<small>House</small></span>
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="product.html">Rooms</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
 </body>
 </html>
