@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home | Morrowfen House</title>
     <link rel="icon" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -26,26 +29,39 @@
     </header>
 
     <main id="main" tabindex="-1">
-        <section class="section wrap columns">
-            <div>
+        <section class="section wrap hero">
+            <div class="hero-text">
                 <h1>Book a room at Morrowfen</h1>
-                <p>Starts at $450 a night for 3 bed 2 bathroom.</p>
+                <p class="hero-line">Starts at $450 a night for 3 bed 2 bathroom</p>
                 <a class="button" href="product.html">View room</a>
             </div>
-            <img src="images/hero.jpg" width="800" height="600"
+            <img class="hero-thumb" src="images/hero.jpg" width="800" height="600"
                  alt="Placeholder: two wooden cabins in tall golden grass">
         </section>
 
         <section class="section wrap">
-            <h2>Stay in the house</h2>
-            <p>[Placeholder: a short description of the room and what makes a stay at Morrowfen special.]</p>
-            <a href="about.html">About us</a>
+            <img class="wide-img" src="images/interior.jpg" width="1200" height="750"
+                 alt="Placeholder: living area with wooden shelves, beams and a long table">
+            <h2 class="center">Stay in the house</h2>
+            <p class="center">[Placeholder: a short description of the room and what makes a stay at Morrowfen special.]</p>
+            <p class="center"><a href="about.html">About us</a></p>
         </section>
 
         <section class="section wrap">
-            <h2>Things to do at Morrowfen</h2>
-            <p>[Placeholder: describe dining on site and hiking nearby.]</p>
-            <a href="product.html">View room details</a>
+            <h2 class="center">Things to do at Morrowfen</h2>
+            <div class="things">
+                <figure>
+                    <img src="images/dining.jpg" width="800" height="600"
+                         alt="Placeholder: a table set with plates of food">
+                    <figcaption>Dining</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/hike.jpg" width="800" height="600"
+                         alt="Placeholder: autumn hills under a pale sky">
+                    <figcaption>Hike</figcaption>
+                </figure>
+            </div>
+            <p class="center"><a href="product.html">View room details</a></p>
         </section>
     </main>
 
