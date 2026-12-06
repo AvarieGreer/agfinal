@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms | Morrowfen House</title>
+    <link rel="icon" href="images/favicon.png">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap header-row">
+            <a href="index.html">
+                <img src="images/logo.png" alt="Morrowfen House home"
+                     width="160" height="60">
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="product.html" aria-current="page">Rooms</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <section class="section wrap columns">
+            <div class="gallery">
+                <img src="images/product-1.jpg" width="800" height="600"
+                     alt="Placeholder: bedroom with a four-poster bed">
+                <img src="images/product-2.jpg" width="800" height="600"
+                     alt="Placeholder: bathroom with a soaking tub">
+            </div>
+            <div>
+                <h1>3 Bed 2 Bath Room</h1>
+                <p>$450 a night</p>
+                <form id="cart-form">
+                    <label for="quantity">Nights</label>
+                    <input id="quantity" type="number" value="1" min="1" step="1" required>
+                    <button class="button" type="submit">Add to cart</button>
+                    <p id="cart-status" role="status">Demo cart: 0 nights</p>
+                </form>
+
+                <section aria-labelledby="details-heading">
+                    <h2 id="details-heading">Room details</h2>
+                    <div class="tab-buttons">
+                        <button type="button" class="tab-button tab-active"
+                                data-tab="overview" aria-controls="overview"
+                                aria-pressed="true">Overview</button>
+                        <button type="button" class="tab-button"
+                                data-tab="features" aria-controls="features"
+                                aria-pressed="false">Features</button>
+                    </div>
+                    <div class="tab-panel" id="overview">
+                        <p>[Placeholder: about the room.]</p>
+                    </div>
+                    <div class="tab-panel" id="features">
+                        <p>[Placeholder: amenities and features.]</p>
+                    </div>
+                </section>
+
+                <section aria-labelledby="faq-heading">
+                    <h2 id="faq-heading">Frequently asked questions</h2>
+                    <button type="button" class="faq-question"
+                            aria-controls="answer-one" aria-expanded="false">
+                        [Placeholder question 1]
+                    </button>
+                    <div class="faq-answer" id="answer-one"><p>[Placeholder answer 1]</p></div>
+                    <button type="button" class="faq-question"
+                            aria-controls="answer-two" aria-expanded="false">
+                        [Placeholder question 2]
+                    </button>
+                    <div class="faq-answer" id="answer-two"><p>[Placeholder answer 2]</p></div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap header-row">
+            <a href="index.html">
+                <img src="images/logo.png" alt="Morrowfen House home"
+                     width="160" height="60">
+            </a>
+            <nav aria-label="Footer navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="product.html" aria-current="page">Rooms</a></li>
+                </ul>
+            </nav>
+        </div>
+        <p class="wrap credits">[Placeholder: photo and design credits]</p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="js/script.js" defer></script>
+</body>
+</html>
