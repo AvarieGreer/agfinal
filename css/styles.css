@@ -128,6 +128,22 @@ main {
   color: white;
 }
 
+/* Header and footer image logo */
+.brand img {
+  width: 115px;
+  height: auto;
+  max-height: 75px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Keep logo aligned with navigation */
+.brand {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
 /* HOME PAGE */
 
 .home-intro {
