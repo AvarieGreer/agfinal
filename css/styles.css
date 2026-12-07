@@ -543,4 +543,12 @@ input, select {
   .related-images img {
     height: 76px;
   }
+
+  .about-main,
+.product-main {
+  width: 100%;
+  max-width: 100%;
+  padding-left: max(18px, calc((100% - 1120px) / 2));
+  padding-right: max(18px, calc((100% - 1120px) / 2));
+}
 }
