@@ -1,0 +1,532 @@
+:root {
+  --page: #1d1d1b;
+  --olive: #333315;
+  --olive-light: #454522;
+  --sage: #b9b48d;
+  --sage-light: #c8c2a0;
+  --ink: #33311f;
+  --muted-ink: #686448;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+.page-wrap {
+  width: min(100% - 36px, 1120px);
+  margin: auto;
+}
+
+/* HEADER */
+
+.site-header,
+.site-footer {
+  background: var(--olive);
+  color: var(--sage-light);
+}
+
+.header-inner,
+.footer-inner {
+  width: min(100% - 36px, 1120px);
+  min-height: 74px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--sage-light);
+  text-decoration: none;
+}
+
+.brand-mark {
+  font-size: 47px;
+  line-height: .8;
+  transform: rotate(-25deg);
+}
+
+.brand-name {
+  font-size: 19px;
+  line-height: .85;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.brand-name small {
+  display: block;
+  margin-top: 5px;
+  font-size: 10px;
+  font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: .15em;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links a {
+  color: var(--sage-light);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 10px;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+/* HOME PAGE */
+
+main {
+  background: var(--sage);
+}
+
+.home-intro {
+  min-height: 235px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.05fr;
+  align-items: center;
+  gap: 26px;
+  padding: 28px 0;
+}
+
+.eyebrow,
+.section-kicker {
+  margin-bottom: 12px;
+  color: var(--muted-ink);
+  text-transform: uppercase;
+  letter-spacing: .13em;
+  font-size: 9px;
+}
+
+h1, h2 {
+  font-weight: normal;
+  text-transform: uppercase;
+  line-height: 1.12;
+}
+
+h1 {
+  font-size: 27px;
+}
+
+h2 {
+  font-size: 17px;
+}
+
+.intro-copy {
+  padding-left: 22px;
+}
+
+.intro-booking {
+  align-self: end;
+  padding-bottom: 16px;
+  font-size: 12px;
+}
+
+.price-note {
+  text-transform: uppercase;
+  font-size: 10px;
+}
+
+.rounded-image {
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.intro-image {
+  width: 100%;
+  height: 180px;
+}
+
+.home-feature {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+.activities-section {
+  padding: 34px 0 70px;
+}
+
+.activities-section .section-kicker {
+  text-align: center;
+}
+
+.activity-grid {
+  width: 82%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.activity-card {
+  text-decoration: none;
+  text-align: center;
+}
+
+.activity-card img {
+  width: 100%;
+  height: 175px;
+}
+
+.activity-card span {
+  display: block;
+  margin-top: 7px;
+  text-transform: uppercase;
+  font-size: 10px;
+}
+
+/* ABOUT PAGE */
+
+.about-main {
+  min-height: 620px;
+  padding: 54px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+}
+
+.about-copy {
+  padding: 12px 8px 0 10%;
+}
+
+.text-block {
+  margin-bottom: 54px;
+  max-width: 490px;
+}
+
+.text-block p:not(.section-kicker) {
+  font-size: 11px;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.text-block a {
+  font-size: 11px;
+  text-decoration: none;
+}
+
+.about-image {
+  width: 100%;
+  height: 240px;
+}
+
+.signup-panel {
+  margin-top: 24px;
+  padding: 25px;
+  background: rgba(231, 226, 195, .48);
+}
+
+.signup-panel p {
+  font-size: 11px;
+}
+
+label {
+  display: block;
+  margin: 12px 0 5px;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+input, select {
+  width: 100%;
+  min-height: 36px;
+  padding: 8px 10px;
+  border: 1px solid rgba(51, 49, 31, .25);
+  background: rgba(245, 241, 219, .65);
+  color: var(--ink);
+}
+
+/* BUTTONS */
+
+.button {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 11px 18px;
+  border: 1px solid var(--olive);
+  background: var(--olive);
+  color: var(--sage-light);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--olive-light);
+}
+
+.button-full {
+  width: 100%;
+}
+
+.status-message {
+  min-height: 1em;
+  margin-top: 10px;
+  font-size: 10px;
+}
+
+/* PRODUCT PAGE */
+
+.product-main {
+  padding: 28px 0 36px;
+}
+
+.room-gallery {
+  display: grid;
+  grid-template-columns: 1.6fr .8fr;
+  gap: 12px;
+  padding: 14px;
+  background: var(--olive);
+}
+
+.gallery-large {
+  width: 100%;
+  height: 270px;
+}
+
+.gallery-small {
+  display: grid;
+  gap: 12px;
+}
+
+.gallery-small img {
+  width: 100%;
+  height: 129px;
+}
+
+.product-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  padding: 22px 0;
+}
+
+.room-description h1 {
+  font-size: 19px;
+}
+
+.room-description p:not(.section-kicker) {
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.booking-box {
+  justify-self: end;
+  width: 330px;
+}
+
+.room-price {
+  font-size: 18px;
+}
+
+.room-price span {
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.date-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.date-row input {
+  min-width: 0;
+  font-size: 10px;
+}
+
+/* TABS AND FAQ */
+
+.product-extras {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  padding: 20px 0;
+  border-top: 1px solid rgba(51, 49, 31, .25);
+}
+
+.product-extras h2 {
+  font-size: 14px;
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 7px;
+  margin-bottom: 10px;
+}
+
+.tab-button,
+.faq-question {
+  border: 1px solid var(--olive);
+  padding: 9px 13px;
+  background: transparent;
+  color: var(--ink);
+  text-transform: uppercase;
+  font-size: 9px;
+  cursor: pointer;
+}
+
+.tab-button.tab-active,
+.faq-question.faq-open {
+  background: var(--olive);
+  color: var(--sage-light);
+}
+
+.tab-panel,
+.faq-answer {
+  padding: 12px;
+  background: rgba(231, 226, 195, .45);
+  font-size: 10px;
+}
+
+.tab-panel p,
+.faq-answer p {
+  margin: 0;
+}
+
+.faq-question {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin-top: 7px;
+}
+
+.related-images {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding-top: 10px;
+}
+
+.related-images img {
+  width: 100%;
+  height: 125px;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+  .header-inner,
+  .footer-inner {
+    flex-direction: column;
+    justify-content: center;
+    padding: 14px 0;
+    gap: 12px;
+  }
+
+  .home-intro {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .intro-image {
+    grid-column: 1 / -1;
+    height: 210px;
+  }
+
+  .activity-grid {
+    width: 100%;
+  }
+
+  .activity-card img {
+    height: 130px;
+  }
+
+  .about-main {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .about-copy {
+    padding: 0 4px;
+  }
+
+  .product-details,
+  .product-extras {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-box {
+    justify-self: stretch;
+    width: 100%;
+  }
+
+  .gallery-large {
+    height: 220px;
+  }
+
+  .gallery-small img {
+    height: 104px;
+  }
+
+  .related-images img {
+    height: 95px;
+  }
+}
+
+@media (max-width: 430px) {
+
+  .nav-links {
+    gap: 22px;
+  }
+
+  .home-intro {
+    grid-template-columns: 1fr;
+  }
+
+  .intro-image {
+    grid-column: auto;
+  }
+
+  .room-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-small {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .gallery-small img {
+    height: 110px;
+  }
+
+  .related-images img {
+    height: 76px;
+  }
+}
